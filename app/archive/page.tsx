@@ -47,7 +47,6 @@ function ArchiveView({ content }: { content: ContentSnapshot }) {
                   <p className="measure mt-3 text-charcoal/80">{entry.summary}</p>
                 </div>
                 <div className="flex flex-col items-start gap-4 md:items-end">
-                  <p className="status-pill text-bronze">{entry.status}</p>
                   <Link href={`/archive/${entry.slug}`} className="btn btn-line text-near-black">
                     Full entry →
                   </Link>

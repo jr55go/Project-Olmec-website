@@ -40,7 +40,6 @@ async function ArchiveDetailView({ params }: { params: Promise<{ slug: string }>
             fallback={entry.title}
           />
           <EditableText as="p" className="measure mt-6 text-stone" archiveSlug={entry.slug} archiveField="summary" fallback={entry.summary} />
-          <p className="status-pill mt-8 text-bronze">{entry.status}</p>
         </div>
       </section>
       <article className="site-wrap py-16">

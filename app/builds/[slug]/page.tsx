@@ -45,10 +45,7 @@ async function BuildView({ params }: { params: Promise<{ slug: string }> }) {
             buildField="description"
             fallback={build.description}
           />
-          <div className="mt-8 flex flex-wrap gap-6 text-sm text-stone">
-            <p className="status-pill text-bronze">{build.status}</p>
-            <p>{build.publishedAt}</p>
-          </div>
+          <p className="mt-8 text-sm text-stone">{build.publishedAt}</p>
         </div>
       </section>
 
@@ -118,8 +115,7 @@ async function BuildView({ params }: { params: Promise<{ slug: string }> }) {
 
       <section className="py-20">
         <div className="site-wrap">
-          <p className="label">05 / Development status</p>
-          <h2 className="display mt-4 text-4xl">{build.status}</h2>
+          <p className="label">05 / Development</p>
           <div className="mt-10 grid gap-8 md:grid-cols-2">
             {[
               ["What is working", build.development.working],

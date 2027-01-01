@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { buildCategories, buildStatuses } from "@/content/builds";
+import { buildCategories } from "@/content/builds";
 import type { Build } from "@/content/types";
 import { useEditor } from "./editor/EditorProvider";
 import { ProjectCard } from "./ProjectCard";
@@ -10,15 +10,10 @@ export function BuildsExplorer({ builds }: { builds: Build[] }) {
   const editor = useEditor();
   const source = editor.builds.length ? editor.builds.filter((build) => editor.canEdit || build.published !== false) : builds;
   const [category, setCategory] = useState<string>("All");
-  const [status, setStatus] = useState<string>("All");
 
   const filtered = useMemo(() => {
-    return source.filter((build) => {
-      const categoryOk = category === "All" || build.categories.includes(category as Build["category"]);
-      const statusOk = status === "All" || build.status === status;
-      return categoryOk && statusOk;
-    });
-  }, [source, category, status]);
+    return source.filter((build) => category === "All" || build.categories.includes(category as Build["category"]));
+  }, [source, category]);
 
   return (
     <div>
@@ -33,22 +28,6 @@ export function BuildsExplorer({ builds }: { builds: Build[] }) {
                 className="filter-chip"
                 aria-pressed={category === item}
                 onClick={() => setCategory(item)}
-              >
-                {item}
-              </button>
-            ))}
-          </div>
-        </div>
-        <div>
-          <p className="label">Status</p>
-          <div className="mt-3 flex flex-wrap gap-2">
-            {["All", ...buildStatuses].map((item) => (
-              <button
-                key={item}
-                type="button"
-                className="filter-chip"
-                aria-pressed={status === item}
-                onClick={() => setStatus(item)}
               >
                 {item}
               </button>

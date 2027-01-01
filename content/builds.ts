@@ -188,7 +188,7 @@ export const builds: Build[] = [
     publishedAt: "2026-12-18",
     featured: true,
     overview: [
-      "Project Olmec’s digital twin platform covers institutional and domain twins. The active flagship build constructs high-fidelity digital twins of every member of the U.S. Congress, across the House and the Senate.",
+      "Project Olmec’s digital twin platform covers institutional and domain twins. This flagship build constructs high-fidelity digital twins of every member of the U.S. Congress, across the House and the Senate.",
       "Each twin is grounded in the public record: roll-call votes, sponsored and co-sponsored bills, committee hearings, floor speeches, public statements, and state or district constituency data.",
       "The purpose is not to impersonate a lawmaker. It is to model stated positions, voting patterns, and institutional context well enough that a proposed bill, amendment, or policy narrative can be run through committee and floor dynamics and then compared with later public behavior.",
     ],

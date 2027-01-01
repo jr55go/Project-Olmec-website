@@ -6,7 +6,7 @@ import { fallbackSnapshot, loadContent, type ContentSnapshot } from "@/lib/conte
 
 export const metadata: Metadata = {
   title: "Builds",
-  description: "Scientific agent swarms, policy systems, and digital twins developed within Project Olmec.",
+  description: "Selected builds from Project Olmec’s ongoing program of research and construction.",
 };
 
 function BuildsView({ content }: { content: ContentSnapshot }) {
