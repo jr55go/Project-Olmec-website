@@ -52,7 +52,6 @@ async function ResearchView({ params }: { params: Promise<{ slug: string }> }) {
             fallback={entry.title}
           />
           <EditableText as="p" className="measure mt-6 text-stone" researchSlug={entry.slug} researchField="abstract" fallback={entry.abstract} />
-          <p className="status-pill mt-8 text-bronze">{entry.status}</p>
         </div>
       </section>
       <div className="relative aspect-[16/9] bg-charcoal">

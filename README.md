@@ -93,6 +93,7 @@ cursor/
 migrations/
   001_create_inquiries.sql
   002_content.sql
+  003_selected_builds_copy.sql
 public/
   og.jpg                          Link preview image
   images/hero-olmec-pyramid.jpg
@@ -131,6 +132,7 @@ Migrations live in `migrations/` and are additive:
 
 - `001_create_inquiries.sql` creates `inquiries`.
 - `002_content.sql` creates `content_meta`, `site_settings`, `page_fields`, `builds`, `research_entries`, `archive_entries`, and `media_assets`.
+- `003_selected_builds_copy.sql` updates selected framing strings only when a row still holds the previous default text.
 
 `npm run build` runs `next build` and then `node scripts/migrate.mjs`. The migrate script does nothing when `DATABASE_URL` is unset. When it is set, it applies any migration that is not yet recorded in `schema_migrations`.
 

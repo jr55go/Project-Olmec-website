@@ -31,9 +31,8 @@ export function ProjectCard({
   const body = (
     <>
       {media}
-      <div className="mt-5 flex items-center justify-between gap-4">
+      <div className="mt-5">
         <p className="label">{live.category}</p>
-        <p className="status-pill text-bronze">{live.status}</p>
       </div>
       <EditableText
         as="h3"

@@ -10,7 +10,7 @@ import { fallbackSnapshot, loadContent, type ContentSnapshot } from "@/lib/conte
 export const metadata: Metadata = {
   title: "Capabilities",
   description:
-    "Scientific agent swarms, policy systems, digital twins, and the engineering path from first investigation to deployment.",
+    "How Project Olmec researches, builds, and deploys systems, including selected scientific, policy, and institutional work.",
 };
 
 const capabilityNumbers = ["01", "02", "03", "04", "05", "06"] as const;

@@ -6,7 +6,7 @@ export const site = {
   mission: "Engineer systems that can carry serious scientific, policy, and institutional work.",
   promise: "Turn frontier methods into systems that can be examined and used.",
   description:
-    "Project Olmec is an independent SI/AI laboratory building scientific agent swarms, policy systems, and digital twins.",
+    "Project Olmec is an independent SI/AI laboratory. This site presents selected builds and research from an ongoing program.",
 };
 
 export const nav = [

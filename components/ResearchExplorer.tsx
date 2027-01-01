@@ -52,7 +52,6 @@ export function ResearchExplorer({ entries }: { entries: ResearchEntry[] }) {
                 <p className="measure mt-4 text-charcoal/80">{entry.abstract}</p>
               </div>
               <div className="flex flex-col items-start gap-4 md:items-end">
-                <p className="status-pill text-bronze">{entry.status}</p>
                 <Link href={`/research/${entry.slug}`} className="btn btn-line text-near-black">
                   Read entry →
                 </Link>

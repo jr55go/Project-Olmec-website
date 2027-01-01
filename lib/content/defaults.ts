@@ -11,7 +11,7 @@ export const pageDefaults: Record<string, string> = {
   "home.hero.headline": "Visionaries of Super Intelligence",
   "home.hero.lead": "We research, build, and deploy autonomous systems for problems that exceed a single model.",
   "home.hero.support":
-    "Scientific agent swarms, consumer-credit policy engines, and digital twins of public institutions.",
+    "Selected work includes scientific agent swarms, consumer-credit policy engines, and digital twins of public institutions.",
   "home.hero.cta": "Explore the Lab →",
   "home.hero.image": "/images/hero-olmec-pyramid.jpg",
   "home.hero.imageAlt": "Olmec colossal basalt head and stepped pyramid in volcanic mist at twilight",
@@ -21,14 +21,14 @@ export const pageDefaults: Record<string, string> = {
   "home.lab.p1":
     "Project Olmec is an independent SI/AI laboratory. We take on questions that require coordinated reasoning, durable engineering, and a record that can be examined.",
   "home.lab.p2":
-    "The work moves from investigation to construction: multi-agent swarms, policy systems, and digital twins built to be tested, revised, and held to a public standard.",
+    "The work moves from investigation to construction. Public examples include multi-agent swarms, policy systems, and digital twins, built to be tested, revised, and held to a public standard, with more underway.",
   "home.lab.p3": "We cover the full path from first research through specialization, integration, and deployment.",
 
   "home.builds.label": "02 / Selected Builds",
-  "home.builds.title": "Three programs in the laboratory.",
+  "home.builds.title": "A few of the systems we’ve built.",
   "home.builds.copy":
-    "Current work spans the molecular origins of life, Buy Now, Pay Later policy, and digital twins of the United States Congress.",
-  "home.builds.cta": "Explore All Builds →",
+    "Representative work from an ongoing program. These selected builds include the molecular origins of life, Buy Now, Pay Later policy, and digital twins of the United States Congress. More is underway.",
+  "home.builds.cta": "Explore selected builds →",
 
   "home.research.label": "03 / Research",
   "home.research.title": "Questions that can be tested.",
@@ -81,9 +81,9 @@ export const pageDefaults: Record<string, string> = {
 
   "builds.label": "01 / The Laboratory",
   "builds.title": "Builds",
-  "builds.subheading": "Scientific swarms, policy systems, and digital twins.",
+  "builds.subheading": "Representative work from an ongoing program.",
   "builds.copy":
-    "The public record of what Project Olmec is building. Each program is described at the level of method: what the system takes in, how the roles divide the work, and what remains unfinished.",
+    "A selection of recent builds from a broader body of research and construction. Each entry describes the method: what the system takes in, how the roles divide the work, and what remains unfinished. More is underway.",
 
   "research.label": "02 / Research",
   "research.title": "Questions that can be tested.",
@@ -96,7 +96,7 @@ export const pageDefaults: Record<string, string> = {
   "capabilities.label": "03 / Capabilities",
   "capabilities.title": "Systems, purpose-built.",
   "capabilities.copy":
-    "From scientific agent swarms to policy engines and institutional digital twins, we develop systems designed around a specific problem, a specific record, and a specific standard of review.",
+    "We develop systems around a specific problem, a specific record, and a specific standard of review. Scientific agent swarms, policy engines, and institutional digital twins are among the forms that work takes.",
   "capabilities.image": "/images/build-congress-twins.jpg",
   "capabilities.imageAlt": "U.S. Capitol dome and colonnade at twilight",
   "capabilities.01.title": "Autonomous Agents",
@@ -136,7 +136,7 @@ export const pageDefaults: Record<string, string> = {
   "about.title": "Project Olmec",
   "about.subheading": "An independent SI/AI laboratory.",
   "about.copy":
-    "We investigate difficult problems and engineer systems that can be examined: scientific swarms, policy engines, and digital twins.",
+    "We investigate difficult problems and engineer systems that can be examined. The public record shows selected work, including scientific swarms, policy engines, and digital twins, with more underway.",
   "about.image": "/images/olmec-about-head.jpg",
   "about.imageAlt": "Olmec colossal volcanic basalt head in bronze and stone light",
   "about.legacy.label": "The Olmec Legacy",
